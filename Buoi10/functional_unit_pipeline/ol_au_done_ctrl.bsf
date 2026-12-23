@@ -1,0 +1,30 @@
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 224 96)
+	(text "ol_au_done_ctrl" (rect 5 0 143 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 64 25 76)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "s[12..0]" (rect 0 0 60 14)(font "Arial" (font_size 8)))
+		(text "s[12..0]" (rect 21 27 81 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 208 32)
+		(output)
+		(text "C[2..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "C[2..0]" (rect 134 27 188 41)(font "Arial" (font_size 8)))
+		(line (pt 208 32)(pt 192 32)(line_width 3))
+	)
+	(port
+		(pt 208 48)
+		(output)
+		(text "Done" (rect 0 0 32 14)(font "Arial" (font_size 8)))
+		(text "Done" (rect 155 43 188 57)(font "Arial" (font_size 8)))
+		(line (pt 208 48)(pt 192 48))
+	)
+	(drawing
+		(rectangle (rect 16 16 192 64))
+	)
+)

@@ -1,0 +1,30 @@
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 216 96)
+	(text "XOR_8bit" (rect 5 0 80 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 64 25 76)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "A[7..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "A[7..0]" (rect 21 27 74 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "X" (rect 0 0 12 14)(font "Arial" (font_size 8)))
+		(text "X" (rect 21 43 33 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 200 32)
+		(output)
+		(text "Y[7..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "Y[7..0]" (rect 126 27 180 41)(font "Arial" (font_size 8)))
+		(line (pt 200 32)(pt 184 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 184 64))
+	)
+)

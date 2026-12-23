@@ -1,0 +1,141 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions
+and other software and tools, and its AMPP partner logic
+functions, and any output files from any of the foregoing
+(including device programming or simulation files), and any
+associated documentation or information are expressly subject
+to the terms and conditions of the Altera Program License
+Subscription Agreement, Altera MegaCore Function License
+Agreement, or other applicable license agreement, including,
+without limitation, that your use is for the sole purpose of
+programming logic devices manufactured by Altera and sold by
+Altera or its authorized distributors.  Please refer to the
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 192 304)
+	(text "output_logic" (rect 5 0 91 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 272 25 284)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Q[2..0]" (rect 0 0 51 14)(font "Arial" (font_size 8)))
+		(text "Q[2..0]" (rect 21 27 72 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "L1" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "L1" (rect 140 27 156 41)(font "Arial" (font_size 8)))
+		(line (pt 176 32)(pt 160 32))
+	)
+	(port
+		(pt 176 48)
+		(output)
+		(text "L2" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "L2" (rect 140 43 156 57)(font "Arial" (font_size 8)))
+		(line (pt 176 48)(pt 160 48))
+	)
+	(port
+		(pt 176 64)
+		(output)
+		(text "L3" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "L3" (rect 140 59 156 73)(font "Arial" (font_size 8)))
+		(line (pt 176 64)(pt 160 64))
+	)
+	(port
+		(pt 176 80)
+		(output)
+		(text "E_R1" (rect 0 0 30 14)(font "Arial" (font_size 8)))
+		(text "E_R1" (rect 126 75 156 89)(font "Arial" (font_size 8)))
+		(line (pt 176 80)(pt 160 80))
+	)
+	(port
+		(pt 176 96)
+		(output)
+		(text "E_R2" (rect 0 0 30 14)(font "Arial" (font_size 8)))
+		(text "E_R2" (rect 126 91 156 105)(font "Arial" (font_size 8)))
+		(line (pt 176 96)(pt 160 96))
+	)
+	(port
+		(pt 176 112)
+		(output)
+		(text "E_R3" (rect 0 0 30 14)(font "Arial" (font_size 8)))
+		(text "E_R3" (rect 126 107 156 121)(font "Arial" (font_size 8)))
+		(line (pt 176 112)(pt 160 112))
+	)
+	(port
+		(pt 176 128)
+		(output)
+		(text "F2" (rect 0 0 16 14)(font "Arial" (font_size 8)))
+		(text "F2" (rect 140 123 156 137)(font "Arial" (font_size 8)))
+		(line (pt 176 128)(pt 160 128))
+	)
+	(port
+		(pt 176 144)
+		(output)
+		(text "F1[1..0]" (rect 0 0 58 14)(font "Arial" (font_size 8)))
+		(text "F1[1..0]" (rect 98 139 156 153)(font "Arial" (font_size 8)))
+		(line (pt 176 144)(pt 160 144)(line_width 3))
+	)
+	(port
+		(pt 176 160)
+		(output)
+		(text "E_In1" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_In1" (rect 119 155 156 169)(font "Arial" (font_size 8)))
+		(line (pt 176 160)(pt 160 160))
+	)
+	(port
+		(pt 176 176)
+		(output)
+		(text "E_AU2" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_AU2" (rect 119 171 156 185)(font "Arial" (font_size 8)))
+		(line (pt 176 176)(pt 160 176))
+	)
+	(port
+		(pt 176 192)
+		(output)
+		(text "E_SH1" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_SH1" (rect 119 187 156 201)(font "Arial" (font_size 8)))
+		(line (pt 176 192)(pt 160 192))
+	)
+	(port
+		(pt 176 208)
+		(output)
+		(text "E_In2" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_In2" (rect 119 203 156 217)(font "Arial" (font_size 8)))
+		(line (pt 176 208)(pt 160 208))
+	)
+	(port
+		(pt 176 224)
+		(output)
+		(text "E_AU1" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_AU1" (rect 119 219 156 233)(font "Arial" (font_size 8)))
+		(line (pt 176 224)(pt 160 224))
+	)
+	(port
+		(pt 176 240)
+		(output)
+		(text "E_SH3" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "E_SH3" (rect 119 235 156 249)(font "Arial" (font_size 8)))
+		(line (pt 176 240)(pt 160 240))
+	)
+	(port
+		(pt 176 256)
+		(output)
+		(text "Done" (rect 0 0 30 14)(font "Arial" (font_size 8)))
+		(text "Done" (rect 126 251 156 265)(font "Arial" (font_size 8)))
+		(line (pt 176 256)(pt 160 256))
+	)
+	(drawing
+		(rectangle (rect 16 16 160 272))
+	)
+)

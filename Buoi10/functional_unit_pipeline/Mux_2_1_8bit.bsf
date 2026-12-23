@@ -1,0 +1,37 @@
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 216 112)
+	(text "Mux_2_1_8bit" (rect 5 0 116 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 80 25 92)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "S" (rect 0 0 12 14)(font "Arial" (font_size 8)))
+		(text "S" (rect 21 27 33 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "A[7..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "A[7..0]" (rect 21 43 74 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "B[7..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "B[7..0]" (rect 21 59 74 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 200 32)
+		(output)
+		(text "F[7..0]" (rect 0 0 53 14)(font "Arial" (font_size 8)))
+		(text "F[7..0]" (rect 126 27 180 41)(font "Arial" (font_size 8)))
+		(line (pt 200 32)(pt 184 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 184 80))
+	)
+)
