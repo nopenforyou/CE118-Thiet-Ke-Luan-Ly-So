@@ -1,0 +1,22 @@
+Project,Total_LE,Flip_Flops,TimeQuest_Fmax_MHz,Restricted_Fmax_MHz,TimingSim_MinPeriod_ns,TimingSim_Freq_MHz,Notes
+Buoi2/Encoding_A,3,2,1333.33,420.17,6,166.67,3-block FSM (Minimum-bit-change)
+Buoi2/Encoding_B,3,2,1333.33,420.17,6,166.67,3-block FSM (Prioritized adjacency)
+Buoi2/Encoding_C,4,3,1100.11,420.17,6,166.67,3-block FSM (One-hot)
+Buoi3/Bai1/Use_dff,1,1,1610.31,420.17,5.8,172.41,Parity toggle recognizer (D-FF)
+Buoi3/Bai1/Use_jkff,1,1,1610.31,420.17,6,166.67,Parity toggle recognizer (JK-FF)
+Buoi3/Bai1/Use_tff,1,1,1610.31,420.17,5.8,172.41,Parity toggle recognizer (T-FF)
+Buoi3/Bai2,3,2,1333.33,420.17,8,125.00,>=3 ones sequence recognizer
+Buoi4,9,4,504.54,420.17,7,142.86,4-bit BCD Up/Down counter
+Buoi5/Bai5_1_RAM,501,0,N/A,N/A,20,50.00,Level-sensitive dlatch cells (no clock domain)
+Buoi5/Bai5_2_Push_Down_Stack_32x8,529,9,456.83,420.17,30,33.33,LIFO stack 32x8 (IO[7..0] read path ~13-14ns)
+Buoi5/Bai5_3_FIFO_Queue_32x8,577,12,389.11,389.11,30,33.33,Circular FIFO 32x8 (IO[7..0] read path ~13-14.5ns)
+Buoi6/Bai6_1_Tong_1_den_8,21,11,448.03,420.17,6,166.67,Sum 1..8 (13 theoretical FFs optimized to 11)
+Buoi6/Bai6_2_Dem_Bit_1,31,15,446.43,420.17,20,50.00,8-bit 1-bit counter (SRwPL_8bit + Counter_4bit)
+Buoi8/SRA_Graph_Partitioning,112,26,221.78,221.78,12,83.33,Register allocation (R3 MSB optimized)
+Buoi8/SRA_Left_Edge,120,27,208.77,208.77,12,83.33,Register allocation (full 27 FFs)
+Buoi9/Bai9_1_Prioritized_Partitioning,98,26,144.36,144.36,9,111.11,Hardware sharing (MUX selector)
+Buoi9/Bai9_2_Connection_Merging,141,26,130.75,130.75,10,100.00,Hardware sharing (Shared bus)
+Buoi9/Bai9_3_Register_Merging,124,26,144.53,144.53,10,100.00,Hardware sharing (RegFile_2x8bit)
+Buoi10/functional_unit_pipeline,103,55,185.74,185.74,10 (internal 9),100.00 (internal 111.11),14 cycles/result
+Buoi10/datapath_pipeline,121,44,132.91,132.91,9,111.11,5 cycles/result (best throughput & I/O timing)
+Buoi10/mix_pipeline,130,97,193.24,193.24,10,100.00,7 cycles/result (highest internal Fmax)
