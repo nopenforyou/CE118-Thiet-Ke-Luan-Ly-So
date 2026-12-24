@@ -15,4 +15,4 @@ set_global_assignment -name BDF_FILE output_logic.bdf
 set_global_assignment -name SIMULATION_MODE TIMING
 set_global_assignment -name VECTOR_OUTPUT_FORMAT VWF
 set_global_assignment -name SIM_OVERWRITE_WAVEFORM_INPUTS ON
-set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE Timing_4ns_result.vwf
+set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE Timing_5ns.vwf
